@@ -2,9 +2,9 @@
 
 FPS solo d'entraînement, en 3D dans le navigateur. Un centre de tir en béton et acier : un stand de 120 m, deux halls de combat, une tour de parcours au-dessus du vide. Les adversaires et les cibles sont des robots humanoïdes d'exercice (aucune cible humaine). Jeu original.
 
-Lancer : servir `web/` (`npx --yes http-server . -p 5180 -c-1 -o`, entrée `site` de `.claude/launch.json`) puis ouvrir http://localhost:5180/loisirs/centre-tir/.
+Lancer : servir `web/` (`npx --yes http-server . -p 5180 -c-1 -o`, entrée `site` de `.claude/launch.json`) puis ouvrir http://localhost:5180/loisirs/secteur-7/.
 
-État : jouable, créé le 2026-12-03, **publié le 2026-12-03** : dépôt `yoannservices/centre-tir`, en ligne sur https://yoannservices.github.io/centre-tir/ (statut « Terminé » au hub).
+État : jouable, créé le 2026-12-03, **publié le 2026-12-03** : dépôt `yoannservices/secteur-7`, en ligne sur https://yoannservices.github.io/secteur-7/ (statut « Terminé » au hub).
 
 ## Contenu
 
@@ -64,6 +64,6 @@ test/logic.mjs           node test/logic.mjs
 ## Tester
 
 - `node test/logic.mjs` : saut, double saut unique, élan, pas de traversée, escalier, course murale, sauts muraux, chaque passage du parcours franchi par une suite de touches, points d'apparition, navigation reliée, rayons, armes, robots (réaction, pas de tir à travers un mur), sauvegarde.
-- Navigateur : http://localhost:5180/loisirs/centre-tir/, panneau visible.
+- Navigateur : http://localhost:5180/loisirs/secteur-7/, panneau visible.
 - Pas testé : prise en main réelle au clavier/souris et à la manette (menus compris), son.
 - Difficulté (test) : temps pour abattre un joueur immobile à 15 m par un robot seul, environ Recrue 11-14 s, Soldat 6-7 s, Vétéran 3 s, Élite 2 s.
