@@ -1,2 +1,48 @@
-<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><title>Secteur 7</title></head><body><script src="assets/site.js" data-project="loisirs/centre-tir/index.html"></script></body></html>
+<!DOCTYPE html>
+<html class="sim" lang="fr" data-cat="loisirs" data-hk-skip="map compass pause">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Secteur 7</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/theme.css" />
+  <link rel="stylesheet" href="./assets/simulateur.css" />
+  <script src="./assets/loader.js" data-name="Secteur 7" data-driving="secteur7" data-description="Centre d’entraînement au tir : stand, match contre des robots, vagues et parcours avec courses murales." data-controls="# Touches de base|Z Q S D : se déplacer|Souris : viser · Clic : tirer|Échap : pause|C : vue 1re / 3e personne|M : plan du hall|# Touches du jeu|Clic droit : viser, lunette|Espace : saut, double saut, saut mural|Maj : courir ; en l’air : élan|Ctrl : s’accroupir ; en courant : glissade|R : recharger (parcours : recommencer)|1 à 6, molette : changer d’arme|F : couteau · G : grenade|A / E : se pencher|Manette : sticks bouger et viser · RT tirer · LT viser · A sauter · B glissade · X recharger · Y arme · LB grenade · RB couteau · L3 courir/élan · R3 vue · Back plan · Start pause"></script>
+  <script src="./assets/driving-base.js"></script>
+  <script src="./assets/site.js" data-project="loisirs/centre-tir/index.html"></script>
+  <script src="./assets/gamepad.js" data-profile="none" data-cam="0"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/" } }
+  </script>
+  <script type="module">import { patch } from './assets/perf.js'; import * as T from 'three'; patch(T);</script>
+</head>
+<body class="home">
+  <canvas id="gl" tabindex="0" aria-label="Secteur 7, jeu de tir à la première personne en 3D"></canvas>
+  <div id="hud" hidden>
+    <div id="h-top"></div>
+    <div id="h-feed" aria-live="polite"></div>
+    <div id="h-cross"><i></i><i></i><i></i><i></i></div>
+    <div id="h-hit"></div>
+    <div id="h-hp"></div>
+    <div id="h-ammo"></div>
+    <div id="h-slots"></div>
+    <div id="h-move"><i id="h-dash" title="Élan"></i><i id="h-wall" hidden title="Course murale"></i></div>
+    <div id="h-toast" aria-live="polite"></div>
+    <div id="h-big" aria-live="polite"></div>
+    <div id="h-prompt"></div>
+    <div id="h-dmg"></div>
+    <div id="h-dir"></div>
+  </div>
+  <div id="scope" hidden><i></i></div>
+  <canvas id="plan" hidden aria-label="Plan du hall"></canvas>
+  <button id="pause-btn" aria-label="Pause">Pause</button>
+  <div id="screen"></div>
+  <div id="fade"></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
