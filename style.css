@@ -128,3 +128,7 @@ html #game-loader h1 { font: 700 clamp(56px, 9vw, 104px)/.9 var(--cond); text-tr
 html #game-loader .gl-stage, html #game-loader .gl-percent { font: 400 15px var(--mono); color: var(--dim); } html #game-loader .gl-bar { height: 4px; background: rgba(230, 227, 220, .15); border-radius: 0; } html #game-loader .gl-bar i { background: var(--ink); box-shadow: none; border-radius: 0; }
 html.ui-mini .ui-bar { left: auto; right: 12px; top: auto; bottom: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 2px; box-shadow: none; } html.ui-mini .ui-btn { background: none; border: 0; color: var(--ink); border-radius: 0; } html.ui-mini .ui-btn:hover { background: rgba(255, 255, 255, .08); }
 html.ui-mini body:not(.home) .ui-bar { opacity: 0; pointer-events: none; visibility: hidden; }
+
+/* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
+:root{--acc:#c9866a;--panel:rgba(17,20,22,.9);--panel2:#1a1e21;--steel:#2b3136;--line:rgba(230,227,220,.11)}
+button{border-radius:8px}

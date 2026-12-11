@@ -33,7 +33,7 @@ export class UI {
 
   title() {
     const st = save.st, acc = st.shots ? Math.round(st.hits / st.shots * 100) : 0;
-    this.open('title', `<div class="plate"><p class="kicker">Centre d’entraînement au tir</p><h1>Secteur 7</h1><p class="lede">Halls de béton, robots d’exercice, quatre manières de s’entraîner. Personne ne compte les douilles.</p>
+    this.open('title', `<div class="plate"><p class="kicker">Centre d’entraînement au tir</p><h1><small class="genre" style="display:block;font-size:max(14px,.32em);letter-spacing:.04em;line-height:1.6">Tir contre robots</small>Secteur 7</h1><p class="lede">Halls de béton, robots d’exercice, quatre manières de s’entraîner. Personne ne compte les douilles.</p>
       <button class="go" data-do="toSelect">Jouer</button>
       <dl class="mini"><div><dt>Crédits</dt><dd>${save.cr}</dd></div><div><dt>Robots neutralisés</dt><dd>${st.kills}</dd></div><div><dt>Précision</dt><dd>${acc} %</dd></div><div><dt>Parcours</dt><dd>${save.rec.parcours ? clock(save.rec.parcours, true) : '—'}</dd></div></dl>
       <nav class="row"><button class="ghost" data-do="toAtelier:title">Atelier</button><button class="ghost" data-do="toSettings:title">Réglages</button><button class="ghost" data-do="toKeys:title">Commandes</button></nav></div>`);
