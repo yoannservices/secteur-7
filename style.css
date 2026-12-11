@@ -132,3 +132,6 @@ html.ui-mini body:not(.home) .ui-bar { opacity: 0; pointer-events: none; visibil
 /* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
 :root{--acc:#c9866a;--panel:rgba(17,20,22,.9);--panel2:#1a1e21;--steel:#2b3136;--line:rgba(230,227,220,.11)}
 button{border-radius:8px}
+
+/* ---------- 2026-12-11 : affichage en jeu allégé ---------- */
+#h-slots{display:none!important}
